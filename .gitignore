@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+upstream/
+weights/
+runs/
+.DS_Store
