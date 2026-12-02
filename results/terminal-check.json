@@ -1,0 +1,14 @@
+[
+  {
+    "block": 0,
+    "command": "left",
+    "input_to_file_seconds": 1.7461564331315458,
+    "decoded_block_frames": 9
+  },
+  {
+    "block": 1,
+    "command": "right",
+    "input_to_file_seconds": 1.7588706370443106,
+    "decoded_block_frames": 12
+  }
+]
