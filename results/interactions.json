@@ -1,0 +1,32 @@
+[
+  {
+    "block": 0,
+    "command": "still",
+    "input_to_file_seconds": 1.783578700851649,
+    "decoded_block_frames": 9
+  },
+  {
+    "block": 1,
+    "command": "left",
+    "input_to_file_seconds": 1.8645450281910598,
+    "decoded_block_frames": 12
+  },
+  {
+    "block": 2,
+    "command": "left",
+    "input_to_file_seconds": 1.844243427272886,
+    "decoded_block_frames": 12
+  },
+  {
+    "block": 3,
+    "command": "right",
+    "input_to_file_seconds": 1.8688753237947822,
+    "decoded_block_frames": 12
+  },
+  {
+    "block": 4,
+    "command": "right",
+    "input_to_file_seconds": 1.9397337310947478,
+    "decoded_block_frames": 12
+  }
+]

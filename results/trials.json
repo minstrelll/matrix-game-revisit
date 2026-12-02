@@ -1,0 +1,9650 @@
+[
+  {
+    "trial": "runs/residential-42/left-recent",
+    "conditions": {
+      "action": "left",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1207.400390625,
+      "rollout_gpu_ms": 6721.58203125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 27.72553154313937,
+      "generate_export_seconds": 10.204094899818301,
+      "cuda_peak_allocated_mib": 11518.216796875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "346dac0c131246072b6b28faa5209032b0aa8938d96e89f73f1033862d1d2bd1"
+  },
+  {
+    "trial": "runs/residential-42/return-action",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "action",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1234.4576416015625,
+      "rollout_gpu_ms": 6856.63330078125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 27.72553154313937,
+      "generate_export_seconds": 10.372257430106401,
+      "cuda_peak_allocated_mib": 11518.1123046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "23fb6862c67ec5ad45c33dc070e32b952b6d9413756fa237c5014ba9f60f5454"
+  },
+  {
+    "trial": "runs/residential-42/return-anchor",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "anchor",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            0,
+            3
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 4,
+          "kept": [
+            0,
+            4
+          ],
+          "sink_frames": 3
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1223.5489501953125,
+      "rollout_gpu_ms": 6814.12939453125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 27.72553154313937,
+      "generate_export_seconds": 10.27208998799324,
+      "cuda_peak_allocated_mib": 11519.6748046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "c385cdb1abc7eaeb932374e73d50abe35407c0682da45c78432286d52bcc797d"
+  },
+  {
+    "trial": "runs/residential-42/return-recent",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1218.272216796875,
+      "rollout_gpu_ms": 6792.08740234375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 27.72553154313937,
+      "generate_export_seconds": 10.297930407803506,
+      "cuda_peak_allocated_mib": 11517.7138671875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "5b6ab1bc5428fa991a9ba0298a64ea718dd8d194653ec772b5c91065886af40d"
+  },
+  {
+    "trial": "runs/residential-42/right-recent",
+    "conditions": {
+      "action": "right",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1214.817138671875,
+      "rollout_gpu_ms": 6759.068359375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 27.72553154313937,
+      "generate_export_seconds": 10.235002780798823,
+      "cuda_peak_allocated_mib": 11518.255859375,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "f74c0c6a08450de301c3f3594163db0a7c65bc1ddf35e1fcbdbaaf73984ef817"
+  },
+  {
+    "trial": "runs/residential-42/still-recent",
+    "conditions": {
+      "action": "still",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1291.1156005859375,
+      "rollout_gpu_ms": 6788.6630859375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 27.72553154313937,
+      "generate_export_seconds": 10.572619269602,
+      "cuda_peak_allocated_mib": 11519.4248046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "487657074962f186aee2e92234c9030483d99ddd4878cabead7ecbf38104f5cd"
+  },
+  {
+    "trial": "runs/residential-43/left-recent",
+    "conditions": {
+      "action": "left",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1235.6116943359375,
+      "rollout_gpu_ms": 6889.3798828125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.204592027701437,
+      "generate_export_seconds": 10.413195088971406,
+      "cuda_peak_allocated_mib": 11518.216796875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "32a22da1673ee7273f3e6a679c11c7c741e9a1877f2c735cb61434e8612f1769"
+  },
+  {
+    "trial": "runs/residential-43/return-action",
+    "conditions": {
+      "action": "return",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "action",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1256.7447509765625,
+      "rollout_gpu_ms": 6957.3486328125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.204592027701437,
+      "generate_export_seconds": 10.596065658610314,
+      "cuda_peak_allocated_mib": 11518.1123046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "a397bd1baad9566138de3da1644f790b04723df8dd8b6b705b18017c52ed9fe2"
+  },
+  {
+    "trial": "runs/residential-43/return-anchor",
+    "conditions": {
+      "action": "return",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "anchor",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            0,
+            3
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 4,
+          "kept": [
+            0,
+            4
+          ],
+          "sink_frames": 3
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1243.62841796875,
+      "rollout_gpu_ms": 6930.60888671875,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.204592027701437,
+      "generate_export_seconds": 10.437910418957472,
+      "cuda_peak_allocated_mib": 11519.6748046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "9ec4e339bc12a11ca2528436b7fd381ff19f7f25cfdcdb7a92a1d56842307a73"
+  },
+  {
+    "trial": "runs/residential-43/return-recent",
+    "conditions": {
+      "action": "return",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1241.70654296875,
+      "rollout_gpu_ms": 6925.8037109375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.204592027701437,
+      "generate_export_seconds": 10.425697771366686,
+      "cuda_peak_allocated_mib": 11517.7138671875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "7d402e6bc8f215959b15dba03c17728abfaa80daaf1dade31a93b134e124c821"
+  },
+  {
+    "trial": "runs/residential-43/right-recent",
+    "conditions": {
+      "action": "right",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1238.4010009765625,
+      "rollout_gpu_ms": 6907.484375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.204592027701437,
+      "generate_export_seconds": 10.426497409120202,
+      "cuda_peak_allocated_mib": 11518.255859375,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "45f7ebd23f6b54a2ae83f11d1f5b2d34f53c1c38c553922838eb126f25d2f3e2"
+  },
+  {
+    "trial": "runs/residential-43/still-recent",
+    "conditions": {
+      "action": "still",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "c1f0394b2ff9ef816261d85ca0bc750311a332c1e65ed1f1d81f8ceefd9d67c7"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1312.1617431640625,
+      "rollout_gpu_ms": 6958.66162109375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.204592027701437,
+      "generate_export_seconds": 10.72576876822859,
+      "cuda_peak_allocated_mib": 11519.4248046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "ef2f5c85134b157b621642cfdee72a7f080656988ebe5a9f98ecbf88eff0023f"
+  },
+  {
+    "trial": "runs/road351-42/left-recent",
+    "conditions": {
+      "action": "left",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1226.8564453125,
+      "rollout_gpu_ms": 6840.27392578125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.69473236333579,
+      "generate_export_seconds": 10.342955138068646,
+      "cuda_peak_allocated_mib": 11518.216796875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "2555da03202639648774188ece6a2b754ea843dba292aceb593edc12735a0446"
+  },
+  {
+    "trial": "runs/road351-42/return-action",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "action",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1269.74658203125,
+      "rollout_gpu_ms": 6979.9501953125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.69473236333579,
+      "generate_export_seconds": 10.835307840723544,
+      "cuda_peak_allocated_mib": 11518.1123046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "b61306a92e6ad30f156e89cc470be1883e3b043a912f2fb57c3c8dd99005a6ab"
+  },
+  {
+    "trial": "runs/road351-42/return-anchor",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "anchor",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            0,
+            3
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 4,
+          "kept": [
+            0,
+            4
+          ],
+          "sink_frames": 3
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1247.078369140625,
+      "rollout_gpu_ms": 6952.408203125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.69473236333579,
+      "generate_export_seconds": 10.724512849003077,
+      "cuda_peak_allocated_mib": 11519.6748046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "fe80ac1286ccd5bd19c4e03caaf6fb4c65edd658fc909a4aaaaf9cd0c89190c9"
+  },
+  {
+    "trial": "runs/road351-42/return-recent",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1250.1278076171875,
+      "rollout_gpu_ms": 6931.5654296875,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.69473236333579,
+      "generate_export_seconds": 10.559932709671557,
+      "cuda_peak_allocated_mib": 11517.7138671875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "1ae3d49ca40e644df75e9d0f96e4c8223278581c21c6bf4da39221aa8cc3f211"
+  },
+  {
+    "trial": "runs/road351-42/right-recent",
+    "conditions": {
+      "action": "right",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1233.3773193359375,
+      "rollout_gpu_ms": 6884.3798828125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.69473236333579,
+      "generate_export_seconds": 10.602616613730788,
+      "cuda_peak_allocated_mib": 11518.255859375,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "4c5075ce9d0cff7b6eea83fdbd4cc68e0a2488f4d25b73de7d7cd3c4a6d26810"
+  },
+  {
+    "trial": "runs/road351-42/still-recent",
+    "conditions": {
+      "action": "still",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1300.33154296875,
+      "rollout_gpu_ms": 6886.1279296875,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.69473236333579,
+      "generate_export_seconds": 10.425534463953227,
+      "cuda_peak_allocated_mib": 11519.4248046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "7972f00eb645c5937dd81cddfa3a54f114afccc67a3d6326501b29c691bb4bd1"
+  },
+  {
+    "trial": "runs/road351-43/left-recent",
+    "conditions": {
+      "action": "left",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1232.2242431640625,
+      "rollout_gpu_ms": 6892.9677734375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.754783979151398,
+      "generate_export_seconds": 10.380994672887027,
+      "cuda_peak_allocated_mib": 11518.216796875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "263da36c9ee780e37007f5e8208af2f53a6cd205a51eae769cc34688bb56038c"
+  },
+  {
+    "trial": "runs/road351-43/return-action",
+    "conditions": {
+      "action": "return",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "action",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1263.584228515625,
+      "rollout_gpu_ms": 7001.05810546875,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.754783979151398,
+      "generate_export_seconds": 10.81745507195592,
+      "cuda_peak_allocated_mib": 11518.1123046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "5e771f71f2b6c74f066f118bde869e4bc5d587bf4388078009b69fe0c1ed6e9d"
+  },
+  {
+    "trial": "runs/road351-43/return-anchor",
+    "conditions": {
+      "action": "return",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "anchor",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            0,
+            3
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 4,
+          "kept": [
+            0,
+            4
+          ],
+          "sink_frames": 3
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1255.2784423828125,
+      "rollout_gpu_ms": 7008.22314453125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.754783979151398,
+      "generate_export_seconds": 10.793043450918049,
+      "cuda_peak_allocated_mib": 11519.6748046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "b0ff79cec5206f4275712e4bbdc12af6a36bcf1324255a826cd0b0e2d68944ee"
+  },
+  {
+    "trial": "runs/road351-43/return-recent",
+    "conditions": {
+      "action": "return",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1250.05517578125,
+      "rollout_gpu_ms": 6947.73876953125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.754783979151398,
+      "generate_export_seconds": 10.545894620008767,
+      "cuda_peak_allocated_mib": 11517.7138671875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "223833a35a6133c209f0d90e85a0600078e8dc105faf39b96409dbada1b94cc0"
+  },
+  {
+    "trial": "runs/road351-43/right-recent",
+    "conditions": {
+      "action": "right",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1239.19970703125,
+      "rollout_gpu_ms": 6926.26123046875,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.754783979151398,
+      "generate_export_seconds": 10.616595355793834,
+      "cuda_peak_allocated_mib": 11518.255859375,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "ceaf072dc8045aaa558b5e867f6ab3d0aac657210f53aef13461021d6a498199"
+  },
+  {
+    "trial": "runs/road351-43/still-recent",
+    "conditions": {
+      "action": "still",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "9bb30cc4d6cdf52c63064e60a7052c46a5ee27e6b04d7a726752673c4894d4fa"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1310.4107666015625,
+      "rollout_gpu_ms": 6927.58740234375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 24.754783979151398,
+      "generate_export_seconds": 10.486442088149488,
+      "cuda_peak_allocated_mib": 11519.4248046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "3001cd2e84bfb2cbc7ff519e065f084dc9824b95b9cede011adcb792d4956260"
+  },
+  {
+    "trial": "runs/road393-42/left-recent",
+    "conditions": {
+      "action": "left",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1245.348876953125,
+      "rollout_gpu_ms": 6908.330078125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.911871670279652,
+      "generate_export_seconds": 10.65562792494893,
+      "cuda_peak_allocated_mib": 11518.216796875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "e3d187f4d8c60e2327fa7a1e36ad8824250c4accf23b8f914788b1fa2489876a"
+  },
+  {
+    "trial": "runs/road393-42/return-action",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "action",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1249.4744873046875,
+      "rollout_gpu_ms": 6974.736328125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.911871670279652,
+      "generate_export_seconds": 10.72157131601125,
+      "cuda_peak_allocated_mib": 11518.1123046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "d5b2b6d5c4f5d5b44ed86279e7fa8040ad8daf9c660d7f5743b94b848692d4bc"
+  },
+  {
+    "trial": "runs/road393-42/return-anchor",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "anchor",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            0,
+            3
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 4,
+          "kept": [
+            0,
+            4
+          ],
+          "sink_frames": 3
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1250.3101806640625,
+      "rollout_gpu_ms": 6944.85009765625,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.911871670279652,
+      "generate_export_seconds": 10.555609315168113,
+      "cuda_peak_allocated_mib": 11519.6748046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "9c9d7eec99a9806c81bf03aa8e97743d8a7f304cae4d15682ccdee27e2b9dd8f"
+  },
+  {
+    "trial": "runs/road393-42/return-recent",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1254.1009521484375,
+      "rollout_gpu_ms": 6960.51513671875,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.911871670279652,
+      "generate_export_seconds": 10.647283129394054,
+      "cuda_peak_allocated_mib": 11517.7138671875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "be789ff056b370bcc8c63fcb8cb56527fbd0548ed230d376e7c19540f3724ed4"
+  },
+  {
+    "trial": "runs/road393-42/right-recent",
+    "conditions": {
+      "action": "right",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1243.0509033203125,
+      "rollout_gpu_ms": 6936.650390625,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.911871670279652,
+      "generate_export_seconds": 10.657858996652067,
+      "cuda_peak_allocated_mib": 11518.255859375,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "26f881b43081a47ea9538f64498a181b11c81a3fed0a01b9030f6f6303db1e59"
+  },
+  {
+    "trial": "runs/road393-42/still-recent",
+    "conditions": {
+      "action": "still",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1338.2236328125,
+      "rollout_gpu_ms": 6984.58740234375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.911871670279652,
+      "generate_export_seconds": 10.921268304809928,
+      "cuda_peak_allocated_mib": 11519.4248046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "25f85b24eeba0d16278ef4e89ae09df0e3ec5074c74189abb867dfd501057de4"
+  },
+  {
+    "trial": "runs/road393-43/left-recent",
+    "conditions": {
+      "action": "left",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1919.3331298828125,
+      "rollout_gpu_ms": 7999.25634765625,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.099109396804124,
+      "generate_export_seconds": 12.840752331074327,
+      "cuda_peak_allocated_mib": 11518.216796875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "56098c2bed3819ab4fee82b94f858519a0fc8756956324c5aa99c77945b24920"
+  },
+  {
+    "trial": "runs/road393-43/return-action",
+    "conditions": {
+      "action": "return",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "action",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1271.590087890625,
+      "rollout_gpu_ms": 7181.64892578125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.099109396804124,
+      "generate_export_seconds": 10.942999484017491,
+      "cuda_peak_allocated_mib": 11518.1123046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "db27d863ba853ce004a02427098204a9223952612429adca3a08a40815a791e6"
+  },
+  {
+    "trial": "runs/road393-43/return-anchor",
+    "conditions": {
+      "action": "return",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "anchor",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            0,
+            3
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 4,
+          "kept": [
+            0,
+            4
+          ],
+          "sink_frames": 3
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1257.5467529296875,
+      "rollout_gpu_ms": 6983.77294921875,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.099109396804124,
+      "generate_export_seconds": 10.613229393027723,
+      "cuda_peak_allocated_mib": 11519.6748046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "11974278cbf9a25c5bf88549278f01d882771be66918d8594532cc7cb50995ad"
+  },
+  {
+    "trial": "runs/road393-43/return-recent",
+    "conditions": {
+      "action": "return",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 2259.81640625,
+      "rollout_gpu_ms": 8015.12939453125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.099109396804124,
+      "generate_export_seconds": 13.380194780882448,
+      "cuda_peak_allocated_mib": 11517.7138671875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "49b6b3e89ffc7382b340883499c5dd78485a94fd79cd712d1f79461169c48d22"
+  },
+  {
+    "trial": "runs/road393-43/right-recent",
+    "conditions": {
+      "action": "right",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1263.640625,
+      "rollout_gpu_ms": 8043.17578125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.099109396804124,
+      "generate_export_seconds": 11.758860568050295,
+      "cuda_peak_allocated_mib": 11518.255859375,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "2af2aa0a9584f35c1750c06929e039b7025f5cd359b75431b6aa613f67f3c0ee"
+  },
+  {
+    "trial": "runs/road393-43/still-recent",
+    "conditions": {
+      "action": "still",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1331.52978515625,
+      "rollout_gpu_ms": 6980.25048828125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 28.099109396804124,
+      "generate_export_seconds": 10.818218978587538,
+      "cuda_peak_allocated_mib": 11519.4248046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "12128725f08640be5452454ec86ec1ac1e0a03e732f3d47b6d743d4b276e92df"
+  },
+  {
+    "trial": "extra/road393-42-15-learned",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "learned",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "selector_weights": [
+        -1.264389244732099,
+        -4.371978889594769
+      ],
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1322.313720703125,
+      "rollout_gpu_ms": 6951.5087890625,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 29.270216753706336,
+      "generate_export_seconds": 10.885787941981107,
+      "cuda_peak_allocated_mib": 11519.4248046875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "be789ff056b370bcc8c63fcb8cb56527fbd0548ed230d376e7c19540f3724ed4"
+  },
+  {
+    "trial": "extra/road393-42-45-learned",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 45,
+      "condition_frames": 177,
+      "policy": "learned",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 5,
+          "kept": [
+            4,
+            5
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 6,
+          "kept": [
+            5,
+            6
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 7,
+          "kept": [
+            6,
+            7
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 8,
+          "kept": [
+            7,
+            8
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 9,
+          "kept": [
+            8,
+            9
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 10,
+          "kept": [
+            9,
+            10
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 11,
+          "kept": [
+            10,
+            11
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 12,
+          "kept": [
+            11,
+            12
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 13,
+          "kept": [
+            12,
+            13
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 14,
+          "kept": [
+            13,
+            14
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "selector_weights": [
+        -1.264389244732099,
+        -4.371978889594769
+      ],
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1330.050048828125,
+      "rollout_gpu_ms": 21200.98828125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "decoded_frames": {
+        "demo.mp4": 177,
+        "demo_icon.mp4": 177
+      },
+      "model_load_seconds": 29.217630888801068,
+      "generate_export_seconds": 30.00563831999898,
+      "cuda_peak_allocated_mib": 11997.6953125,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "6cf5398eb9c6dada1dafea598b6dacccf9b44149d9b69279473e6f71781736c3"
+  },
+  {
+    "trial": "extra/road393-42-45-recent",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 45,
+      "condition_frames": 177,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 5,
+          "kept": [
+            4,
+            5
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 6,
+          "kept": [
+            5,
+            6
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 7,
+          "kept": [
+            6,
+            7
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 8,
+          "kept": [
+            7,
+            8
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 9,
+          "kept": [
+            8,
+            9
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 10,
+          "kept": [
+            9,
+            10
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 11,
+          "kept": [
+            10,
+            11
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 12,
+          "kept": [
+            11,
+            12
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 13,
+          "kept": [
+            12,
+            13
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 14,
+          "kept": [
+            13,
+            14
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1329.1243896484375,
+      "rollout_gpu_ms": 21185.58203125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "decoded_frames": {
+        "demo.mp4": 177,
+        "demo_icon.mp4": 177
+      },
+      "model_load_seconds": 29.086892476771027,
+      "generate_export_seconds": 30.01520915981382,
+      "cuda_peak_allocated_mib": 11997.6953125,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "6cf5398eb9c6dada1dafea598b6dacccf9b44149d9b69279473e6f71781736c3"
+  },
+  {
+    "trial": "extra/road393-42-90-learned",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 90,
+      "condition_frames": 357,
+      "policy": "learned",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 5,
+          "kept": [
+            4,
+            5
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 6,
+          "kept": [
+            5,
+            6
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 7,
+          "kept": [
+            6,
+            7
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 8,
+          "kept": [
+            7,
+            8
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 9,
+          "kept": [
+            8,
+            9
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 10,
+          "kept": [
+            9,
+            10
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 11,
+          "kept": [
+            10,
+            11
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 12,
+          "kept": [
+            11,
+            12
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 13,
+          "kept": [
+            12,
+            13
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 14,
+          "kept": [
+            13,
+            14
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 15,
+          "kept": [
+            14,
+            15
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 16,
+          "kept": [
+            15,
+            16
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 17,
+          "kept": [
+            16,
+            17
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 18,
+          "kept": [
+            17,
+            18
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 19,
+          "kept": [
+            18,
+            19
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 20,
+          "kept": [
+            19,
+            20
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 21,
+          "kept": [
+            20,
+            21
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 22,
+          "kept": [
+            21,
+            22
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 23,
+          "kept": [
+            22,
+            23
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 24,
+          "kept": [
+            23,
+            24
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 25,
+          "kept": [
+            24,
+            25
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 26,
+          "kept": [
+            25,
+            26
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 27,
+          "kept": [
+            26,
+            27
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 28,
+          "kept": [
+            27,
+            28
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 29,
+          "kept": [
+            28,
+            29
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "selector_weights": [
+        -1.264389244732099,
+        -4.371978889594769
+      ],
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1332.1297607421875,
+      "rollout_gpu_ms": 63992.08203125,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "decoded_frames": {
+        "demo.mp4": 357,
+        "demo_icon.mp4": 357
+      },
+      "model_load_seconds": 32.16643439978361,
+      "generate_export_seconds": 80.4518570061773,
+      "cuda_peak_allocated_mib": 12716.90380859375,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "5a2dad02341678846fd4c3ae0b5481b357db49642e4e24e6785a5fbd6333b226"
+  },
+  {
+    "trial": "extra/road393-42-90-recent",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 90,
+      "condition_frames": 357,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 5,
+          "kept": [
+            4,
+            5
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 6,
+          "kept": [
+            5,
+            6
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 7,
+          "kept": [
+            6,
+            7
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 8,
+          "kept": [
+            7,
+            8
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 9,
+          "kept": [
+            8,
+            9
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 10,
+          "kept": [
+            9,
+            10
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 11,
+          "kept": [
+            10,
+            11
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 12,
+          "kept": [
+            11,
+            12
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 13,
+          "kept": [
+            12,
+            13
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 14,
+          "kept": [
+            13,
+            14
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 15,
+          "kept": [
+            14,
+            15
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 16,
+          "kept": [
+            15,
+            16
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 17,
+          "kept": [
+            16,
+            17
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 18,
+          "kept": [
+            17,
+            18
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 19,
+          "kept": [
+            18,
+            19
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 20,
+          "kept": [
+            19,
+            20
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 21,
+          "kept": [
+            20,
+            21
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 22,
+          "kept": [
+            21,
+            22
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 23,
+          "kept": [
+            22,
+            23
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 24,
+          "kept": [
+            23,
+            24
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 25,
+          "kept": [
+            24,
+            25
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 26,
+          "kept": [
+            25,
+            26
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 27,
+          "kept": [
+            26,
+            27
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 28,
+          "kept": [
+            27,
+            28
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 29,
+          "kept": [
+            28,
+            29
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1349.34326171875,
+      "rollout_gpu_ms": 48145.0234375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "decoded_frames": {
+        "demo.mp4": 357,
+        "demo_icon.mp4": 357
+      },
+      "model_load_seconds": 31.330708984751254,
+      "generate_export_seconds": 70.70215779496357,
+      "cuda_peak_allocated_mib": 12716.65673828125,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "5a2dad02341678846fd4c3ae0b5481b357db49642e4e24e6785a5fbd6333b226"
+  },
+  {
+    "trial": "extra/road393-43-15-learned",
+    "conditions": {
+      "action": "return",
+      "seed": 43,
+      "latent_frames": 15,
+      "condition_frames": 57,
+      "policy": "learned",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "selector_weights": [
+        -1.264389244732099,
+        -4.371978889594769
+      ],
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1325.053955078125,
+      "rollout_gpu_ms": 6968.23583984375,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "decoded_frames": {
+        "demo.mp4": 57,
+        "demo_icon.mp4": 57
+      },
+      "model_load_seconds": 30.29961197497323,
+      "generate_export_seconds": 10.984876952599734,
+      "cuda_peak_allocated_mib": 11521.0966796875,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "49b6b3e89ffc7382b340883499c5dd78485a94fd79cd712d1f79461169c48d22"
+  },
+  {
+    "trial": "stress/action",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 180,
+      "condition_frames": 717,
+      "policy": "action",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            0,
+            2
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 3,
+          "kept": [
+            0,
+            3
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 4,
+          "kept": [
+            0,
+            4
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 5,
+          "kept": [
+            0,
+            5
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 6,
+          "kept": [
+            0,
+            6
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 7,
+          "kept": [
+            0,
+            7
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 8,
+          "kept": [
+            0,
+            8
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 9,
+          "kept": [
+            0,
+            9
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 10,
+          "kept": [
+            0,
+            10
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 11,
+          "kept": [
+            0,
+            11
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 12,
+          "kept": [
+            0,
+            12
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 13,
+          "kept": [
+            0,
+            13
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 14,
+          "kept": [
+            0,
+            14
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 15,
+          "kept": [
+            0,
+            15
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 16,
+          "kept": [
+            0,
+            16
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 17,
+          "kept": [
+            0,
+            17
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 18,
+          "kept": [
+            0,
+            18
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 19,
+          "kept": [
+            0,
+            19
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 20,
+          "kept": [
+            0,
+            20
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 21,
+          "kept": [
+            0,
+            21
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 22,
+          "kept": [
+            0,
+            22
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 23,
+          "kept": [
+            0,
+            23
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 24,
+          "kept": [
+            0,
+            24
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 25,
+          "kept": [
+            0,
+            25
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 26,
+          "kept": [
+            0,
+            26
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 27,
+          "kept": [
+            0,
+            27
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 28,
+          "kept": [
+            0,
+            28
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 29,
+          "kept": [
+            0,
+            29
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 30,
+          "kept": [
+            29,
+            30
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 31,
+          "kept": [
+            29,
+            31
+          ],
+          "sink_frames": 3
+        },
+        {
+          "block": 32,
+          "kept": [
+            31,
+            32
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 33,
+          "kept": [
+            32,
+            33
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 34,
+          "kept": [
+            33,
+            34
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 35,
+          "kept": [
+            34,
+            35
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 36,
+          "kept": [
+            35,
+            36
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 37,
+          "kept": [
+            36,
+            37
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 38,
+          "kept": [
+            37,
+            38
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 39,
+          "kept": [
+            38,
+            39
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 40,
+          "kept": [
+            39,
+            40
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 41,
+          "kept": [
+            40,
+            41
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 42,
+          "kept": [
+            41,
+            42
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 43,
+          "kept": [
+            42,
+            43
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 44,
+          "kept": [
+            43,
+            44
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 45,
+          "kept": [
+            44,
+            45
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 46,
+          "kept": [
+            45,
+            46
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 47,
+          "kept": [
+            46,
+            47
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 48,
+          "kept": [
+            47,
+            48
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 49,
+          "kept": [
+            48,
+            49
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 50,
+          "kept": [
+            49,
+            50
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 51,
+          "kept": [
+            50,
+            51
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 52,
+          "kept": [
+            51,
+            52
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 53,
+          "kept": [
+            52,
+            53
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 54,
+          "kept": [
+            53,
+            54
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 55,
+          "kept": [
+            54,
+            55
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 56,
+          "kept": [
+            55,
+            56
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 57,
+          "kept": [
+            56,
+            57
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 58,
+          "kept": [
+            57,
+            58
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 59,
+          "kept": [
+            58,
+            59
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1348.20458984375,
+      "rollout_gpu_ms": 112888.6640625,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "decoded_frames": {
+        "demo.mp4": 717,
+        "demo_icon.mp4": 717
+      },
+      "model_load_seconds": 29.513109346386045,
+      "generate_export_seconds": 149.18816939694807,
+      "cuda_peak_allocated_mib": 14576.99072265625,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "b91e59640a330b3bc3af66becf78383ba5fdc45044f466bf9a9caaa1d81d78d3"
+  },
+  {
+    "trial": "stress/recent",
+    "conditions": {
+      "action": "return",
+      "seed": 42,
+      "latent_frames": 180,
+      "condition_frames": 717,
+      "policy": "recent",
+      "visual_cache": [
+        {
+          "block": 0,
+          "kept": [
+            0
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 1,
+          "kept": [
+            0,
+            1
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 2,
+          "kept": [
+            1,
+            2
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 3,
+          "kept": [
+            2,
+            3
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 4,
+          "kept": [
+            3,
+            4
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 5,
+          "kept": [
+            4,
+            5
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 6,
+          "kept": [
+            5,
+            6
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 7,
+          "kept": [
+            6,
+            7
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 8,
+          "kept": [
+            7,
+            8
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 9,
+          "kept": [
+            8,
+            9
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 10,
+          "kept": [
+            9,
+            10
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 11,
+          "kept": [
+            10,
+            11
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 12,
+          "kept": [
+            11,
+            12
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 13,
+          "kept": [
+            12,
+            13
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 14,
+          "kept": [
+            13,
+            14
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 15,
+          "kept": [
+            14,
+            15
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 16,
+          "kept": [
+            15,
+            16
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 17,
+          "kept": [
+            16,
+            17
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 18,
+          "kept": [
+            17,
+            18
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 19,
+          "kept": [
+            18,
+            19
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 20,
+          "kept": [
+            19,
+            20
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 21,
+          "kept": [
+            20,
+            21
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 22,
+          "kept": [
+            21,
+            22
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 23,
+          "kept": [
+            22,
+            23
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 24,
+          "kept": [
+            23,
+            24
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 25,
+          "kept": [
+            24,
+            25
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 26,
+          "kept": [
+            25,
+            26
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 27,
+          "kept": [
+            26,
+            27
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 28,
+          "kept": [
+            27,
+            28
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 29,
+          "kept": [
+            28,
+            29
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 30,
+          "kept": [
+            29,
+            30
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 31,
+          "kept": [
+            30,
+            31
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 32,
+          "kept": [
+            31,
+            32
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 33,
+          "kept": [
+            32,
+            33
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 34,
+          "kept": [
+            33,
+            34
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 35,
+          "kept": [
+            34,
+            35
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 36,
+          "kept": [
+            35,
+            36
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 37,
+          "kept": [
+            36,
+            37
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 38,
+          "kept": [
+            37,
+            38
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 39,
+          "kept": [
+            38,
+            39
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 40,
+          "kept": [
+            39,
+            40
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 41,
+          "kept": [
+            40,
+            41
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 42,
+          "kept": [
+            41,
+            42
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 43,
+          "kept": [
+            42,
+            43
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 44,
+          "kept": [
+            43,
+            44
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 45,
+          "kept": [
+            44,
+            45
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 46,
+          "kept": [
+            45,
+            46
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 47,
+          "kept": [
+            46,
+            47
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 48,
+          "kept": [
+            47,
+            48
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 49,
+          "kept": [
+            48,
+            49
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 50,
+          "kept": [
+            49,
+            50
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 51,
+          "kept": [
+            50,
+            51
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 52,
+          "kept": [
+            51,
+            52
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 53,
+          "kept": [
+            52,
+            53
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 54,
+          "kept": [
+            53,
+            54
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 55,
+          "kept": [
+            54,
+            55
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 56,
+          "kept": [
+            55,
+            56
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 57,
+          "kept": [
+            56,
+            57
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 58,
+          "kept": [
+            57,
+            58
+          ],
+          "sink_frames": 0
+        },
+        {
+          "block": 59,
+          "kept": [
+            58,
+            59
+          ],
+          "sink_frames": 0
+        }
+      ],
+      "mouse_yaw": [
+        0.0,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        -0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "upstream": "51913b2bfa78a6d54de912b8348b1d318f4d36e2",
+      "image_sha256": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2"
+    },
+    "measurements": {
+      "first_block_gpu_ms": 1323.5394287109375,
+      "rollout_gpu_ms": 85505.1015625,
+      "observed_blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "decoded_frames": {
+        "demo.mp4": 717,
+        "demo_icon.mp4": 717
+      },
+      "model_load_seconds": 31.59820163762197,
+      "generate_export_seconds": 115.40318332985044,
+      "cuda_peak_allocated_mib": 14576.99072265625,
+      "gpu": "NVIDIA RTX A6000",
+      "torch": "2.5.1+cu124"
+    },
+    "video_sha256": "f140a87a9db08da56a5734d72cb2f00e6e13596d9bc02165198ecb156d671c62"
+  }
+]

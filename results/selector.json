@@ -1,0 +1,55 @@
+{
+  "weights": [
+    -1.264389244732099,
+    -4.371978889594769
+  ],
+  "features": [
+    "absolute_heading_difference",
+    "age_in_blocks_divided_by_4"
+  ],
+  "target": "larger geometric inlier count; ignore gaps below five",
+  "sources": {
+    "train": [
+      "residential-42/left-recent",
+      "residential-42/return-recent",
+      "residential-42/right-recent",
+      "residential-42/still-recent",
+      "residential-43/left-recent",
+      "residential-43/return-recent",
+      "residential-43/right-recent",
+      "residential-43/still-recent",
+      "road351-42/left-recent",
+      "road351-42/return-recent",
+      "road351-42/right-recent",
+      "road351-42/still-recent",
+      "road351-43/left-recent",
+      "road351-43/return-recent",
+      "road351-43/right-recent",
+      "road351-43/still-recent"
+    ],
+    "holdout": [
+      "road393-42/left-recent",
+      "road393-42/return-recent",
+      "road393-42/right-recent",
+      "road393-42/still-recent",
+      "road393-43/left-recent",
+      "road393-43/return-recent",
+      "road393-43/right-recent",
+      "road393-43/still-recent"
+    ]
+  },
+  "holdout_sha": "417d3e65c300f655d9bf1ea73c88c56fff5fcf605cd01483e88c70634f195bd2",
+  "optimizer": "full batch logistic regression; 1000 steps, lr 0.1, L2 0.005",
+  "train": {
+    "pairs": 151,
+    "older_preferred": 2,
+    "learned_correct": 148,
+    "recent_correct": 149
+  },
+  "holdout": {
+    "pairs": 80,
+    "older_preferred": 3,
+    "learned_correct": 79,
+    "recent_correct": 77
+  }
+}
